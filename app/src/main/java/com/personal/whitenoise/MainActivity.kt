@@ -75,7 +75,7 @@ class MainActivity : Activity() {
 
         root.addView(label("When to stop", 14f).apply { setPadding(0, dp(28), 0, dp(4)) })
         modeGroup = RadioGroup(this).apply {
-            addView(radio(modeTimedId, "After 2 hours"))
+            addView(radio(modeTimedId, "After ${NoiseService.TIMER_MS / 3_600_000} hours"))
             addView(radio(modeManualId, "When I press Stop"))
             check(if (prefs.getBoolean("timed", true)) modeTimedId else modeManualId)
             setOnCheckedChangeListener { _, id ->

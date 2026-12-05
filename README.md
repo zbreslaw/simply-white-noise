@@ -5,7 +5,7 @@ stops, it turns Bluetooth off so a Bluetooth sleep mask disconnects and powers d
 
 - **Start:** turns Bluetooth on if it's off, waits up to 15 s for a Bluetooth audio
   device, then fades the noise in.
-- **Stop:** happens after 2 hours, when you press Stop (in the app or the notification),
+- **Stop:** happens after 8 hours, when you press Stop (in the app or the notification),
   or when the audio device disconnects. The noise fades out over 8 s, playback stops,
   and Bluetooth turns off.
 

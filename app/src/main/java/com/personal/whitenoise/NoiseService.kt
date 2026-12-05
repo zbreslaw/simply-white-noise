@@ -42,7 +42,7 @@ class NoiseService : Service() {
         const val EXTRA_COLOR = "color"
 
         // ---- Tuning knobs ----
-        const val TIMER_MS = 2L * 60 * 60 * 1000          // 2 hours
+        const val TIMER_MS = 8L * 60 * 60 * 1000          // 8 hours
         private const val SAMPLE_RATE = 48_000
         private const val FADE_IN_MS = 3_000L
         private const val FADE_OUT_MS = 8_000L
