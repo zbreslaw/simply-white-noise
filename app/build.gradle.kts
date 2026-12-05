@@ -1,11 +1,10 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
 }
 
 android {
     namespace = "com.personal.whitenoise"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.personal.whitenoise"
@@ -35,8 +34,3 @@ android {
     }
 }
 
-kotlin {
-    compilerOptions {
-        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17)
-    }
-}
